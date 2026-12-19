@@ -9,3 +9,4 @@ int main() {
     cout << "Tong cua hai so la: " << total << endl;
     return 0;
 }
+//test
